@@ -1,0 +1,9 @@
+﻿photo_id,photo_name,web_id,web_name,web_designation,web_department,score,reason,same_person (yes/no)
+prof-muniba-memon,Dr. Muniba Memon,186,Engr. Muniba Memon,Associate Professor,Information Technology,1.0,same name but different department on the website,
+prof-atta-muhammad-panhyar,Mr. Atta Muhammad Panhyar,160,Engr. Atta Muhammad Muhammad,Assistant Professor,Artificial Intelligence,0.67,partial name match,
+prof-atta-muhammad-panhyar,Mr. Atta Muhammad Panhyar,341,Mr. Atta Muhammad Solangi,Lab Instructor,Mathematics and Statistics,0.67,partial name match,
+prof-intesab-hussain,Prof. Dr. Intesab Hussain,50,Dr. Intesab Hussain Sadhayo,Dean,Computer Systems Engineering,0.67,partial name match,
+prof-adnan-ahmed,Prof. Dr. Adnan Ahmed,229,Dr. Adnan Ahmed Arain,Chairman,Cyber Security,0.67,partial name match,
+prof-wazir-ali-jamro,Dr. Wazir Ali Jamro,340,Dr. Wazir Ali,Assistant Professor,Data Science,0.67,partial name match,
+prof-syed-saeed-ahmed-shah,Syed Saeed Ahmed Shah,209,Mr. Syed Muhammad Saeed Ahmed,Assistant Professor,Basic Science and Related Studies,0.75,partial name match,
+prof-muzaffar-bashir,Dr. Muzaffar Bashir,205,Dr. Muzaffar Bashir Arain,Assistant Professor,Mathematics and Statistics,0.67,partial name match,

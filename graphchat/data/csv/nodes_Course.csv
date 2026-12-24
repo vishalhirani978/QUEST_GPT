@@ -1,0 +1,301 @@
+﻿id,name,aliases,source,verified_date,code,credit_hours,theory_credits,lab_credits,batch,notes
+course-23AI-IS,Information Security,IS,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-IS,3+0,3,0,23AI,
+course-23AI-DL,Deep Learning,DL,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-DL,3+1,3,1,23AI,
+course-23AI-PM,Project Management,PM,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-PM,2+0,2,0,23AI,
+course-23AI-TBW,Technical & Business Writing,T&BW,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-TBW,3+0,3,0,23AI,Printed as T&BW
+course-24AI-OS,Operating Systems,OS,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-OS,2+1,2,1,24AI,
+course-24AI-ANNDL,Artificial Neural Networks & Deep Learning,ANN&DL,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-ANNDL,3+1,3,1,24AI,Printed as ANN&DL
+course-24AI-CN,Computer Networks,CN,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-CN,2+1,2,1,24AI,
+course-24AI-KRR,Knowledge Representation & Reasoning,KRR,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-KRR,3+0,3,0,24AI,
+course-24AI-IM,Introduction to Management,IM,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-IM,2+0,2,0,24AI,
+course-24AI-TA,Theory of Automata,TA,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-TA,2+0,2,0,24AI,
+course-25AI-DS,Data Structures,DS,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-DS,3+1,3,1,25AI,
+course-25AI-SWE,Software Engineering,SWE,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-SWE,3+0,3,0,25AI,
+course-25AI-AI,Artificial Intelligence,AI,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-AI,3+1,3,1,25AI,
+course-25AI-DBS,Database Systems,DBS,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-DBS,3+1,3,1,25AI,
+course-25AI-SP,Statistics and Probability,S&P,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-SP,3+0,3,0,25AI,Printed as S&P
+course-26AI-CF,Computer Fundamentals,CF,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-CF,2+1,2,1,26AI,
+course-26AI-PF,Programming Fundamentals,PF,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-PF,3+1,3,1,26AI,
+course-26AI-IS,Islamic Studies / Ethics,IS,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-IS,2+0,2,0,26AI,Not Information Security (that is 23AI-IS)
+course-26AI-DM,Discrete Mathematics,DM,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-DM,3+0,3,0,26AI,
+course-26AI-FE,Functional English,FE,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-FE,3+0,3,0,26AI,
+course-26AI-AP,Applied Physics,AP,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-AP,2+0,2,0,26AI,
+course-26AI-PC1,Pre-Calculus-I,PC-I|PC-1,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-PC1,3+0,3,0,26AI,Only for pre-medical students; printed as PC-I / PC-1
+course-CS112,Computer Programming,,quest.edu.pk https://quest.edu.pk/teacher/36/,2026-12-20,CS112,,,,,Catalogue course from a teacher's website profile
+course-515,Object Oriented Programming,,quest.edu.pk https://quest.edu.pk/teacher/38/,2026-12-20,515,,,,,Catalogue course from a teacher's website profile
+course-CC122,Object Oriented Programming,,quest.edu.pk https://quest.edu.pk/teacher/38/,2026-12-20,CC122,,,,,Catalogue course from a teacher's website profile
+course-317,Professional and social ethics,,quest.edu.pk https://quest.edu.pk/teacher/38/,2026-12-20,317,,,,,Catalogue course from a teacher's website profile
+course-CS-113,Object Oriented  Programming,,quest.edu.pk https://quest.edu.pk/teacher/38/,2026-12-20,CS-113,,,,,Catalogue course from a teacher's website profile
+course-CS125,Artificial Intelligence,,quest.edu.pk https://quest.edu.pk/teacher/41/,2026-12-20,CS125,,,,,Catalogue course from a teacher's website profile
+course-430,Artificial Intelligence,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,430,,,,,Catalogue course from a teacher's website profile
+course-CC226,Software Engineering,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,CC226,,,,,Catalogue course from a teacher's website profile
+course-167,Computer Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,167,,,,,Catalogue course from a teacher's website profile
+course-332,Database Management Systems,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,332,,,,,Catalogue course from a teacher's website profile
+course-344,Introduction to Computers,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,344,,,,,Catalogue course from a teacher's website profile
+course-SW311,Operating Systems,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,SW311,,,,,Catalogue course from a teacher's website profile
+course-DS-313,Data Warehousing and  Business Intelligence,,quest.edu.pk https://quest.edu.pk/teacher/42/,2026-12-20,DS-313,,,,,Catalogue course from a teacher's website profile
+course-428,Computer Networks,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,428,,,,,Catalogue course from a teacher's website profile
+course-CYS221,Network & Information Security,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,CYS221,,,,,Catalogue course from a teacher's website profile
+course-ITC22,Systems & Network Administration,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,ITC22,,,,,Catalogue course from a teacher's website profile
+course-AI412,Information Security,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,AI412,,,,,Catalogue course from a teacher's website profile
+course-CYS312,Information  Assurance,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,CYS312,,,,,Catalogue course from a teacher's website profile
+course-CY322,Digital  Forensics  &  Malware Analysis,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,CY322,,,,,Catalogue course from a teacher's website profile
+course-DS412,Big Data Analytics,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,DS412,,,,,Catalogue course from a teacher's website profile
+course-359,Mobile and  Wireless Communications,,quest.edu.pk https://quest.edu.pk/teacher/51/,2026-12-20,359,,,,,Catalogue course from a teacher's website profile
+course-SW104,Introduction to Software Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW104,,,,,Catalogue course from a teacher's website profile
+course-426,Software Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,426,,,,,Catalogue course from a teacher's website profile
+course-ITS323,Software Requirement Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,ITS323,,,,,Catalogue course from a teacher's website profile
+course-SW403,Software Re- engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW403,,,,,Catalogue course from a teacher's website profile
+course-SW406,Software Quality Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW406,,,,,Catalogue course from a teacher's website profile
+course-SW301,Software Construction,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW301,,,,,Catalogue course from a teacher's website profile
+course-SW306,Software Project Management,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW306,,,,,Catalogue course from a teacher's website profile
+course-434,Information Security,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,434,,,,,Catalogue course from a teacher's website profile
+course-357,RF and  Microwave Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,357,,,,,Catalogue course from a teacher's website profile
+course-SW205,Software  Design  & Architecture,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW205,,,,,Catalogue course from a teacher's website profile
+course-SW204,Software Req. Engineering,,quest.edu.pk https://quest.edu.pk/teacher/62/,2026-12-20,SW204,,,,,Catalogue course from a teacher's website profile
+course-414,Data Structures & Algorithms,,quest.edu.pk https://quest.edu.pk/teacher/63/,2026-12-20,414,,,,,Catalogue course from a teacher's website profile
+course-300,Computer Programming,,quest.edu.pk https://quest.edu.pk/teacher/63/,2026-12-20,300,,,,,Catalogue course from a teacher's website profile
+course-SW101,Computer Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/63/,2026-12-20,SW101,,,,,Catalogue course from a teacher's website profile
+course-SW302,Elective-I  (Mobile Applications Dev.),,quest.edu.pk https://quest.edu.pk/teacher/65/,2026-12-20,SW302,,,,,Catalogue course from a teacher's website profile
+course-SW404,Formal Methods in Software Engg:,,quest.edu.pk https://quest.edu.pk/teacher/65/,2026-12-20,SW404,,,,,Catalogue course from a teacher's website profile
+course-SW208,Operations Research,,quest.edu.pk https://quest.edu.pk/teacher/65/,2026-12-20,SW208,,,,,Catalogue course from a teacher's website profile
+course-155,Modeling and Simulation,,quest.edu.pk https://quest.edu.pk/teacher/65/,2026-12-20,155,,,,,Catalogue course from a teacher's website profile
+course-CS321,Modelling & Simulation,,quest.edu.pk https://quest.edu.pk/teacher/65/,2026-12-20,CS321,,,,,Catalogue course from a teacher's website profile
+course-50,Quantity Surveying &  Estimation for Civil Works,,quest.edu.pk https://quest.edu.pk/teacher/72/,2026-12-20,50,,,,,Catalogue course from a teacher's website profile
+course-106,Mechanics of Solids,,quest.edu.pk https://quest.edu.pk/teacher/72/,2026-12-20,106,,,,,Catalogue course from a teacher's website profile
+course-39,Geotechnical Engineering,,quest.edu.pk https://quest.edu.pk/teacher/74/,2026-12-20,39,,,,,Catalogue course from a teacher's website profile
+course-45,Hydrology & Water Storage Structures,,quest.edu.pk https://quest.edu.pk/teacher/74/,2026-12-20,45,,,,,Catalogue course from a teacher's website profile
+course-47,Soil Mechanics,,quest.edu.pk https://quest.edu.pk/teacher/80/,2026-12-20,47,,,,,Catalogue course from a teacher's website profile
+course---,Civil Engineering Materials,,quest.edu.pk https://quest.edu.pk/teacher/80/,2026-12-20,--,,,,,Catalogue course from a teacher's website profile
+course-124,Reinforced Concrete Design-II,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,124,,,,,Catalogue course from a teacher's website profile
+course-CT-363,Pre-stressed &  Precast concrete,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,CT-363,,,,,Catalogue course from a teacher's website profile
+course-CT-134,Concrete Technology,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,CT-134,,,,,Catalogue course from a teacher's website profile
+course-34,Plain & Reinforced Concrete,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,34,,,,,Catalogue course from a teacher's website profile
+course-23,Strength of Materials-I,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,23,,,,,Catalogue course from a teacher's website profile
+course-38,Structural Design & Drawing,,quest.edu.pk https://quest.edu.pk/teacher/83/,2026-12-20,38,,,,,Catalogue course from a teacher's website profile
+course-CM-213,Environmental  Management,,quest.edu.pk https://quest.edu.pk/teacher/86/,2026-12-20,CM-213,,,,,Catalogue course from a teacher's website profile
+course-CE-203,Civil Engineering  Drawing,,quest.edu.pk https://quest.edu.pk/teacher/86/,2026-12-20,CE-203,,,,,Catalogue course from a teacher's website profile
+course----,Civil Engineering Geology,,quest.edu.pk https://quest.edu.pk/teacher/86/,2026-12-20,---,,,,,Catalogue course from a teacher's website profile
+course-75,Renewable & Emerging  Energy Technologies,,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,75,,,,,Catalogue course from a teacher's website profile
+course-86,Power Plants,,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,86,,,,,Catalogue course from a teacher's website profile
+course-76,Manufacturing Processes-I,,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,76,,,,,Catalogue course from a teacher's website profile
+course-84,Manufacturing Processes-II,,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,84,,,,,Catalogue course from a teacher's website profile
+course-258,"Health, Safety & Environment",,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,258,,,,,Catalogue course from a teacher's website profile
+course-203,Cleaner Production Techniques,,quest.edu.pk https://quest.edu.pk/teacher/90/,2026-12-20,203,,,,,Catalogue course from a teacher's website profile
+course-87,Heating Ventilation  & Air• Conditions & systmes,,quest.edu.pk https://quest.edu.pk/teacher/93/,2026-12-20,87,,,,,Catalogue course from a teacher's website profile
+course-64,Engineering Dynamics,,quest.edu.pk https://quest.edu.pk/teacher/93/,2026-12-20,64,,,,,Catalogue course from a teacher's website profile
+course-120,Structural Analysis-II,,quest.edu.pk https://quest.edu.pk/teacher/102/,2026-12-20,120,,,,,Catalogue course from a teacher's website profile
+course-125,Geotechnical and Foundation Engineering,,quest.edu.pk https://quest.edu.pk/teacher/102/,2026-12-20,125,,,,,Catalogue course from a teacher's website profile
+course-36,Structural Analysis,,quest.edu.pk https://quest.edu.pk/teacher/102/,2026-12-20,36,,,,,Catalogue course from a teacher's website profile
+course-95,Construction  Materials,,quest.edu.pk https://quest.edu.pk/teacher/102/,2026-12-20,95,,,,,Catalogue course from a teacher's website profile
+course--,Engineering Mechanics,,quest.edu.pk https://quest.edu.pk/teacher/104/,2026-12-20,-,,,,,Catalogue course from a teacher's website profile
+course-301,Engineering Drawing,,quest.edu.pk https://quest.edu.pk/teacher/104/,2026-12-20,301,,,,,Catalogue course from a teacher's website profile
+course-100,Engineering Surveying-I,,quest.edu.pk https://quest.edu.pk/teacher/107/,2026-12-20,100,,,,,Catalogue course from a teacher's website profile
+course-77,Machine Design & CAD-II,,quest.edu.pk https://quest.edu.pk/teacher/109/,2026-12-20,77,,,,,Catalogue course from a teacher's website profile
+course-85,Mechanical Vibrations,,quest.edu.pk https://quest.edu.pk/teacher/109/,2026-12-20,85,,,,,Catalogue course from a teacher's website profile
+course-143,Design of Experiment,,quest.edu.pk https://quest.edu.pk/teacher/109/,2026-12-20,143,,,,,Catalogue course from a teacher's website profile
+course-158,Finite Element Analysis,,quest.edu.pk https://quest.edu.pk/teacher/109/,2026-12-20,158,,,,,Catalogue course from a teacher's website profile
+course-228,Heat & Mass Transfer,,quest.edu.pk https://quest.edu.pk/teacher/113/,2026-12-20,228,,,,,Catalogue course from a teacher's website profile
+course-146,Fluid Mechanics,,quest.edu.pk https://quest.edu.pk/teacher/113/,2026-12-20,146,,,,,Catalogue course from a teacher's website profile
+course-FET-321,Heat Transfer  and  Mass  Transfer,,quest.edu.pk https://quest.edu.pk/teacher/113/,2026-12-20,FET-321,,,,,Catalogue course from a teacher's website profile
+course-ES317,Electronic Communication Systems,,quest.edu.pk https://quest.edu.pk/teacher/115/,2026-12-20,ES317,,,,,Catalogue course from a teacher's website profile
+course-369,Electronic Devices and Circuits,,quest.edu.pk https://quest.edu.pk/teacher/115/,2026-12-20,369,,,,,Catalogue course from a teacher's website profile
+course-315,Power Electronics,,quest.edu.pk https://quest.edu.pk/teacher/117/,2026-12-20,315,,,,,Catalogue course from a teacher's website profile
+course-313,Electrical Power Transmission,,quest.edu.pk https://quest.edu.pk/teacher/119/,2026-12-20,313,,,,,Catalogue course from a teacher's website profile
+course-EL1,Electrical Network Analysis,,quest.edu.pk https://quest.edu.pk/teacher/120/,2026-12-20,EL1,,,,,Catalogue course from a teacher's website profile
+course-314,Control Systems,,quest.edu.pk https://quest.edu.pk/teacher/120/,2026-12-20,314,,,,,Catalogue course from a teacher's website profile
+course-135,Electrical Engineering,,quest.edu.pk https://quest.edu.pk/teacher/122/,2026-12-20,135,,,,,Catalogue course from a teacher's website profile
+course-305,Electrical  Machines,,quest.edu.pk https://quest.edu.pk/teacher/122/,2026-12-20,305,,,,,Catalogue course from a teacher's website profile
+course-308,Advance Electrical  Machines,,quest.edu.pk https://quest.edu.pk/teacher/122/,2026-12-20,308,,,,,Catalogue course from a teacher's website profile
+course-381,Electrical  Machine,,quest.edu.pk https://quest.edu.pk/teacher/122/,2026-12-20,381,,,,,Catalogue course from a teacher's website profile
+course-384,Advanced Electrical Machine,,quest.edu.pk https://quest.edu.pk/teacher/122/,2026-12-20,384,,,,,Catalogue course from a teacher's website profile
+course-380,Digital signal processing,,quest.edu.pk https://quest.edu.pk/teacher/123/,2026-12-20,380,,,,,Catalogue course from a teacher's website profile
+course-ES309,Signals and Systems,,quest.edu.pk https://quest.edu.pk/teacher/123/,2026-12-20,ES309,,,,,Catalogue course from a teacher's website profile
+course-105,Electrical Systems for Buildings,,quest.edu.pk https://quest.edu.pk/teacher/124/,2026-12-20,105,,,,,Catalogue course from a teacher's website profile
+course-429,Numerical Analysis and Computer Applications,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,429,,,,,Catalogue course from a teacher's website profile
+course-322,Power System Control,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,322,,,,,Catalogue course from a teacher's website profile
+course-323,Power System  Protection,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,323,,,,,Catalogue course from a teacher's website profile
+course-148,Statistics & Probability,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,148,,,,,Catalogue course from a teacher's website profile
+course-187,Numerical Analysis & Computer Applications,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,187,,,,,Catalogue course from a teacher's website profile
+course-348,Circuit Analysis,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,348,,,,,Catalogue course from a teacher's website profile
+course-318,Power Distribution and Utilization,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,318,,,,,Catalogue course from a teacher's website profile
+course-468,Optimization Techniques,,quest.edu.pk https://quest.edu.pk/teacher/132/,2026-12-20,468,,,,,Catalogue course from a teacher's website profile
+course-328,Applied Physics,,quest.edu.pk https://quest.edu.pk/teacher/134/,2026-12-20,328,,,,,Catalogue course from a teacher's website profile
+course-221,Basic Electronics,,quest.edu.pk https://quest.edu.pk/teacher/134/,2026-12-20,221,,,,,Catalogue course from a teacher's website profile
+course-175,Electrical Technology,,quest.edu.pk https://quest.edu.pk/teacher/134/,2026-12-20,175,,,,,Catalogue course from a teacher's website profile
+course-EL111,Applied  Physics,,quest.edu.pk https://quest.edu.pk/teacher/135/,2026-12-20,EL111,,,,,Catalogue course from a teacher's website profile
+course-212,Basic Electrical engineering,,quest.edu.pk https://quest.edu.pk/teacher/136/,2026-12-20,212,,,,,Catalogue course from a teacher's website profile
+course-ES11,IoT System Design and Applications,,quest.edu.pk https://quest.edu.pk/teacher/139/,2026-12-20,ES11,,,,,Catalogue course from a teacher's website profile
+course-299,Digital Logic Design,,quest.edu.pk https://quest.edu.pk/teacher/139/,2026-12-20,299,,,,,Catalogue course from a teacher's website profile
+course-382,Embedded  System  and   Microcontroller,,quest.edu.pk https://quest.edu.pk/teacher/139/,2026-12-20,382,,,,,Catalogue course from a teacher's website profile
+course-292,Electronic Devices and Circuits,,quest.edu.pk https://quest.edu.pk/teacher/139/,2026-12-20,292,,,,,Catalogue course from a teacher's website profile
+course-ES104,Basic Electronic Engineering,,quest.edu.pk https://quest.edu.pk/teacher/146/,2026-12-20,ES104,,,,,Catalogue course from a teacher's website profile
+course-ES209,Instrumentation  and Measurements,,quest.edu.pk https://quest.edu.pk/teacher/146/,2026-12-20,ES209,,,,,Catalogue course from a teacher's website profile
+course-BM203,Biomedical  Electronics,,quest.edu.pk https://quest.edu.pk/teacher/151/,2026-12-20,BM203,,,,,Catalogue course from a teacher's website profile
+course-526,Computer Communication and  Networks /ID  Elective - I,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,526,,,,,Catalogue course from a teacher's website profile
+course-527,Digital  Communication &Information Theory,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,527,,,,,Catalogue course from a teacher's website profile
+course-345,Introduction to Telecommunication,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,345,,,,,Catalogue course from a teacher's website profile
+course-354,Wave  Propagation  and Antennas,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,354,,,,,Catalogue course from a teacher's website profile
+course-349,Amplifiers and  Oscillators,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,349,,,,,Catalogue course from a teacher's website profile
+course-521,Electromagnetic  Field Theory,,quest.edu.pk https://quest.edu.pk/teacher/156/,2026-12-20,521,,,,,Catalogue course from a teacher's website profile
+course-520,Linear Integrated  Circuits,,quest.edu.pk https://quest.edu.pk/teacher/163/,2026-12-20,520,,,,,Catalogue course from a teacher's website profile
+course-310,Communication Systems,,quest.edu.pk https://quest.edu.pk/teacher/163/,2026-12-20,310,,,,,Catalogue course from a teacher's website profile
+course-524,Microprocessors  and Microcontrollers/lD  Elective-I,,quest.edu.pk https://quest.edu.pk/teacher/163/,2026-12-20,524,,,,,Catalogue course from a teacher's website profile
+course--1-,Wireless Communication,,quest.edu.pk https://quest.edu.pk/teacher/163/,2026-12-20,-1-,,,,,Catalogue course from a teacher's website profile
+course-356,Probability and Stochastic Processes,,quest.edu.pk https://quest.edu.pk/teacher/165/,2026-12-20,356,,,,,Catalogue course from a teacher's website profile
+course-ES212,Electromagnetic Field Theory,,quest.edu.pk https://quest.edu.pk/teacher/167/,2026-12-20,ES212,,,,,Catalogue course from a teacher's website profile
+course-352,Organizational  Behavior,,quest.edu.pk https://quest.edu.pk/teacher/170/,2026-12-20,352,,,,,Catalogue course from a teacher's website profile
+course-325,Entrepreneurship and Leadership,,quest.edu.pk https://quest.edu.pk/teacher/170/,2026-12-20,325,,,,,Catalogue course from a teacher's website profile
+course-BM431,Medical  Device Quality System  and Standards,,quest.edu.pk https://quest.edu.pk/teacher/172/,2026-12-20,BM431,,,,,Catalogue course from a teacher's website profile
+course-BM307,Biomaterials,,quest.edu.pk https://quest.edu.pk/teacher/175/,2026-12-20,BM307,,,,,Catalogue course from a teacher's website profile
+course-BM308,Biomechanics,,quest.edu.pk https://quest.edu.pk/teacher/175/,2026-12-20,BM308,,,,,Catalogue course from a teacher's website profile
+course-BM103,Physiology,,quest.edu.pk https://quest.edu.pk/teacher/175/,2026-12-20,BM103,,,,,Catalogue course from a teacher's website profile
+course-MTH123,Basic Biology,,quest.edu.pk https://quest.edu.pk/teacher/175/,2026-12-20,MTH123,,,,,Catalogue course from a teacher's website profile
+course-405,Programming Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/184/,2026-12-20,405,,,,,Catalogue course from a teacher's website profile
+course-AL221,Machine Learning,,quest.edu.pk https://quest.edu.pk/teacher/184/,2026-12-20,AL221,,,,,Catalogue course from a teacher's website profile
+course-419,Database Systems,,quest.edu.pk https://quest.edu.pk/teacher/187/,2026-12-20,419,,,,,Catalogue course from a teacher's website profile
+course-ITS121,Digital Logic Design,,quest.edu.pk https://quest.edu.pk/teacher/190/,2026-12-20,ITS121,,,,,Catalogue course from a teacher's website profile
+course-413,Computer Organization & Assembly Language,,quest.edu.pk https://quest.edu.pk/teacher/190/,2026-12-20,413,,,,,Catalogue course from a teacher's website profile
+course-431,Web Engineering,,quest.edu.pk https://quest.edu.pk/teacher/190/,2026-12-20,431,,,,,Catalogue course from a teacher's website profile
+course-440,Human  Computer Interaction,,quest.edu.pk https://quest.edu.pk/teacher/190/,2026-12-20,440,,,,,Catalogue course from a teacher's website profile
+course-404,Computer Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/190/,2026-12-20,404,,,,,Catalogue course from a teacher's website profile
+course-449,Fuzzy  Logic,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,449,,,,,Catalogue course from a teacher's website profile
+course-448,Economics,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,448,,,,,Catalogue course from a teacher's website profile
+course-ITS324,Modeling  &  Simulation,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,ITS324,,,,,Catalogue course from a teacher's website profile
+course-462,Measure Theory,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,462,,,,,Catalogue course from a teacher's website profile
+course-456,Numerical  Analysis-I,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,456,,,,,Catalogue course from a teacher's website profile
+course-463,Numerical Analysis-II,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,463,,,,,Catalogue course from a teacher's website profile
+course-416,Discrete Mathematics,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,416,,,,,Catalogue course from a teacher's website profile
+course-MTH102,Linear Algebra  and Analytical Geometry,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,MTH102,,,,,Catalogue course from a teacher's website profile
+course-CYS411,Cryptography  and Cryptanalysis,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,CYS411,,,,,Catalogue course from a teacher's website profile
+course-11,Applied Calculus,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,11,,,,,Catalogue course from a teacher's website profile
+course-214,"Differential Equations, Power series, Laplace Transform",,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,214,,,,,Catalogue course from a teacher's website profile
+course-457,Real Analysis,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,457,,,,,Catalogue course from a teacher's website profile
+course-MTH-224,Complex Variable and Transform,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,MTH-224,,,,,Catalogue course from a teacher's website profile
+course-466,Functional  Analysis,,quest.edu.pk https://quest.edu.pk/teacher/195/,2026-12-20,466,,,,,Catalogue course from a teacher's website profile
+course-460,Partial  Differential Equations,,quest.edu.pk https://quest.edu.pk/teacher/196/,2026-12-20,460,,,,,Catalogue course from a teacher's website profile
+course-MTH-214,Linear Algebra,,quest.edu.pk https://quest.edu.pk/teacher/196/,2026-12-20,MTH-214,,,,,Catalogue course from a teacher's website profile
+course-MTH114,Discrete Mathematics,,quest.edu.pk https://quest.edu.pk/teacher/196/,2026-12-20,MTH114,,,,,Catalogue course from a teacher's website profile
+course-311,Numerical Analysis with computer applications,,quest.edu.pk https://quest.edu.pk/teacher/196/,2026-12-20,311,,,,,Catalogue course from a teacher's website profile
+course-461,Complex Analysis,,quest.edu.pk https://quest.edu.pk/teacher/200/,2026-12-20,461,,,,,Catalogue course from a teacher's website profile
+course-442,Set Topology,,quest.edu.pk https://quest.edu.pk/teacher/200/,2026-12-20,442,,,,,Catalogue course from a teacher's website profile
+course-452,Group Theory,,quest.edu.pk https://quest.edu.pk/teacher/200/,2026-12-20,452,,,,,Catalogue course from a teacher's website profile
+course-459,Classical Mechanics,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,459,,,,,Catalogue course from a teacher's website profile
+course-101,Fluid Mechanics,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,101,,,,,Catalogue course from a teacher's website profile
+course-140,Complex Variable and Transform,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,140,,,,,Catalogue course from a teacher's website profile
+course-266,Complex Variable & Laplace Transform,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,266,,,,,Catalogue course from a teacher's website profile
+course-261,Differential  Equations & Fourier Series,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,261,,,,,Catalogue course from a teacher's website profile
+course-111,Linear Algebra,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,111,,,,,Catalogue course from a teacher's website profile
+course-451,Ordinary Differential Equations-I,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,451,,,,,Catalogue course from a teacher's website profile
+course-91,Calculus and Analytical Geometry,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,91,,,,,Catalogue course from a teacher's website profile
+course-MS112,Pre-Calculus-1*,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,MS112,,,,,Catalogue course from a teacher's website profile
+course-443,Calculus  -II,,quest.edu.pk https://quest.edu.pk/teacher/202/,2026-12-20,443,,,,,Catalogue course from a teacher's website profile
+course-453,Econometrics,,quest.edu.pk https://quest.edu.pk/teacher/205/,2026-12-20,453,,,,,Catalogue course from a teacher's website profile
+course-411,Communication Skills,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,411,,,,,Catalogue course from a teacher's website profile
+course-514,Engineering Economics & Management,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,514,,,,,Catalogue course from a teacher's website profile
+course-477,Introduction to  Psychology,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,477,,,,,Catalogue course from a teacher's website profile
+course-486,Introduction to Philosophy,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,486,,,,,Catalogue course from a teacher's website profile
+course-432,Technical & Business Writing,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,432,,,,,Catalogue course from a teacher's website profile
+course-10,Functional English,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,10,,,,,Catalogue course from a teacher's website profile
+course-147,Technical report writing & Presentation skills,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,147,,,,,Catalogue course from a teacher's website profile
+course-1010,Intercultural Communication,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,1010,,,,,Catalogue course from a teacher's website profile
+course-312,Technical Writing,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,312,,,,,Catalogue course from a teacher's website profile
+course-MTH303,Professional & Social Ethics,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,MTH303,,,,,Catalogue course from a teacher's website profile
+course-243,Project Management,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,243,,,,,Catalogue course from a teacher's website profile
+course-493,Creative Writing,,quest.edu.pk https://quest.edu.pk/teacher/207/,2026-12-20,493,,,,,Catalogue course from a teacher's website profile
+course-MTH201,Complex Variables and Transforms,,quest.edu.pk https://quest.edu.pk/teacher/210/,2026-12-20,MTH201,,,,,Catalogue course from a teacher's website profile
+course-316,Statistics and Probability,,quest.edu.pk https://quest.edu.pk/teacher/210/,2026-12-20,316,,,,,Catalogue course from a teacher's website profile
+course-377,Differential Equations and Fourier Series,,quest.edu.pk https://quest.edu.pk/teacher/211/,2026-12-20,377,,,,,Catalogue course from a teacher's website profile
+course-20,Linear Algebra & Analytical Geometry,,quest.edu.pk https://quest.edu.pk/teacher/212/,2026-12-20,20,,,,,Catalogue course from a teacher's website profile
+course-136,Applied Calculus,,quest.edu.pk https://quest.edu.pk/teacher/213/,2026-12-20,136,,,,,Catalogue course from a teacher's website profile
+course-170,Applied Calculus,,quest.edu.pk https://quest.edu.pk/teacher/213/,2026-12-20,170,,,,,Catalogue course from a teacher's website profile
+course-254,Applied Calculus,,quest.edu.pk https://quest.edu.pk/teacher/213/,2026-12-20,254,,,,,Catalogue course from a teacher's website profile
+course-289,Applied Calculus,,quest.edu.pk https://quest.edu.pk/teacher/213/,2026-12-20,289,,,,,Catalogue course from a teacher's website profile
+course-MTH124,Communication  Skills,,quest.edu.pk https://quest.edu.pk/teacher/218/,2026-12-20,MTH124,,,,,Catalogue course from a teacher's website profile
+course-MTH115,Functional English,,quest.edu.pk https://quest.edu.pk/teacher/218/,2026-12-20,MTH115,,,,,Catalogue course from a teacher's website profile
+course-490,Syntax,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,490,,,,,Catalogue course from a teacher's website profile
+course-475,Introduction to Language Studies,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,475,,,,,Catalogue course from a teacher's website profile
+course-504,English for Specific Purposes (ESP),,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,504,,,,,Catalogue course from a teacher's website profile
+course-497,Psycholinguistics,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,497,,,,,Catalogue course from a teacher's website profile
+course-491,Sociolinguistics,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,491,,,,,Catalogue course from a teacher's website profile
+course-495,Semantics,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,495,,,,,Catalogue course from a teacher's website profile
+course-503,Pragmatics,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,503,,,,,Catalogue course from a teacher's website profile
+course-479,Phonetics and Phonology,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,479,,,,,Catalogue course from a teacher's website profile
+course-484,Major Literary Movements,,quest.edu.pk https://quest.edu.pk/teacher/220/,2026-12-20,484,,,,,Catalogue course from a teacher's website profile
+course-103,Communication Skills,,quest.edu.pk https://quest.edu.pk/teacher/221/,2026-12-20,103,,,,,Catalogue course from a teacher's website profile
+course-485,Introduction to Morphology,,quest.edu.pk https://quest.edu.pk/teacher/221/,2026-12-20,485,,,,,Catalogue course from a teacher's website profile
+course-476,Study Skills,,quest.edu.pk https://quest.edu.pk/teacher/221/,2026-12-20,476,,,,,Catalogue course from a teacher's website profile
+course-488,Academic Reading and Writing,,quest.edu.pk https://quest.edu.pk/teacher/221/,2026-12-20,488,,,,,Catalogue course from a teacher's website profile
+course-509,Critical Discourse Analysis,,quest.edu.pk https://quest.edu.pk/teacher/221/,2026-12-20,509,,,,,Catalogue course from a teacher's website profile
+course-512,Stylistics,,quest.edu.pk https://quest.edu.pk/teacher/223/,2026-12-20,512,,,,,Catalogue course from a teacher's website profile
+course-482,English Through Technology,,quest.edu.pk https://quest.edu.pk/teacher/223/,2026-12-20,482,,,,,Catalogue course from a teacher's website profile
+course-508,Translation Studies,,quest.edu.pk https://quest.edu.pk/teacher/223/,2026-12-20,508,,,,,Catalogue course from a teacher's website profile
+course-513,Syllabus and Materials Designing,,quest.edu.pk https://quest.edu.pk/teacher/223/,2026-12-20,513,,,,,Catalogue course from a teacher's website profile
+course-CYS122,Computer  Networks,,quest.edu.pk https://quest.edu.pk/teacher/229/,2026-12-20,CYS122,,,,,Catalogue course from a teacher's website profile
+course-438,Cyber Security,,quest.edu.pk https://quest.edu.pk/teacher/229/,2026-12-20,438,,,,,Catalogue course from a teacher's website profile
+course-CYS311,Secure  Software  Design & Development,,quest.edu.pk https://quest.edu.pk/teacher/229/,2026-12-20,CYS311,,,,,Catalogue course from a teacher's website profile
+course-331,Data Structures and Algorithms,,quest.edu.pk https://quest.edu.pk/teacher/229/,2026-12-20,331,,,,,Catalogue course from a teacher's website profile
+course-278,Pollution Control Engineering,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,278,,,,,Catalogue course from a teacher's website profile
+course-CH11,Chemical Engineering Plant Design,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,CH11,,,,,Catalogue course from a teacher's website profile
+course-276,Entrepreneurship  &  Innovation,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,276,,,,,Catalogue course from a teacher's website profile
+course-268,Heat Transfer  Operation,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,268,,,,,Catalogue course from a teacher's website profile
+course-256,Chemical Engineering Thermodynamics-I,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,256,,,,,Catalogue course from a teacher's website profile
+course-263,Chemical Engineering Thermodynamics-II,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,263,,,,,Catalogue course from a teacher's website profile
+course-259,Chemical Engineering Fluid Mechanics-I,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,259,,,,,Catalogue course from a teacher's website profile
+course-262,Chemical Engineering Fluid Mechanics-II,,quest.edu.pk https://quest.edu.pk/teacher/234/,2026-12-20,262,,,,,Catalogue course from a teacher's website profile
+course-AL122,Digital Logic Design,,quest.edu.pk https://quest.edu.pk/teacher/240/,2026-12-20,AL122,,,,,Catalogue course from a teacher's website profile
+course-DS321,Operating Systems,,quest.edu.pk https://quest.edu.pk/teacher/240/,2026-12-20,DS321,,,,,Catalogue course from a teacher's website profile
+course-DS-311,Computer Organization and  Assembly Language,,quest.edu.pk https://quest.edu.pk/teacher/240/,2026-12-20,DS-311,,,,,Catalogue course from a teacher's website profile
+course-DS222,Database Systems,,quest.edu.pk https://quest.edu.pk/teacher/240/,2026-12-20,DS222,,,,,Catalogue course from a teacher's website profile
+course-213,Engineering Drawing & Graphics,,quest.edu.pk https://quest.edu.pk/teacher/247/,2026-12-20,213,,,,,Catalogue course from a teacher's website profile
+course-173,Environmental  Chemistry,,quest.edu.pk https://quest.edu.pk/teacher/247/,2026-12-20,173,,,,,Catalogue course from a teacher's website profile
+course-172,Environmental  Physics,,quest.edu.pk https://quest.edu.pk/teacher/247/,2026-12-20,172,,,,,Catalogue course from a teacher's website profile
+course-CHM-213,Environmental  Chemistry,,quest.edu.pk https://quest.edu.pk/teacher/247/,2026-12-20,CHM-213,,,,,Catalogue course from a teacher's website profile
+course-223,Thermal Systems Engineering,,quest.edu.pk https://quest.edu.pk/teacher/254/,2026-12-20,223,,,,,Catalogue course from a teacher's website profile
+course-217,Fuels & Combustion,,quest.edu.pk https://quest.edu.pk/teacher/254/,2026-12-20,217,,,,,Catalogue course from a teacher's website profile
+course-211,Engineering Thermodynamics,,quest.edu.pk https://quest.edu.pk/teacher/254/,2026-12-20,211,,,,,Catalogue course from a teacher's website profile
+course-FET-121,Basic Agriculture,,quest.edu.pk https://quest.edu.pk/teacher/265/,2026-12-20,FET-121,,,,,Catalogue course from a teacher's website profile
+course-190,"Health, Safety & Environment",,quest.edu.pk https://quest.edu.pk/teacher/265/,2026-12-20,190,,,,,Catalogue course from a teacher's website profile
+course-FET-201,Marketing  and  Agriculture  Business,,quest.edu.pk https://quest.edu.pk/teacher/265/,2026-12-20,FET-201,,,,,Catalogue course from a teacher's website profile
+course-FET-301,Unit  Operation  in  Food  Technology-II,,quest.edu.pk https://quest.edu.pk/teacher/265/,2026-12-20,FET-301,,,,,Catalogue course from a teacher's website profile
+course-246,Clean Coal Technologies,,quest.edu.pk https://quest.edu.pk/teacher/265/,2026-12-20,246,,,,,Catalogue course from a teacher's website profile
+course-ES311,Wave Propagation and Antennas,,quest.edu.pk https://quest.edu.pk/teacher/269/,2026-12-20,ES311,,,,,Catalogue course from a teacher's website profile
+course-SW102,Programming Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/290/,2026-12-20,SW102,,,,,Catalogue course from a teacher's website profile
+course-SW209,Entrepreneurship,,quest.edu.pk https://quest.edu.pk/teacher/290/,2026-12-20,SW209,,,,,Catalogue course from a teacher's website profile
+course-298,Theory of Electromagnetic Field,,quest.edu.pk https://quest.edu.pk/teacher/291/,2026-12-20,298,,,,,Catalogue course from a teacher's website profile
+course-EL206,Electrical  Machines,,quest.edu.pk https://quest.edu.pk/teacher/291/,2026-12-20,EL206,,,,,Catalogue course from a teacher's website profile
+course-353,Digital  Signal  Processing,,quest.edu.pk https://quest.edu.pk/teacher/292/,2026-12-20,353,,,,,Catalogue course from a teacher's website profile
+course-DS415,Platform & Architecture for Data Science,,quest.edu.pk https://quest.edu.pk/teacher/329/,2026-12-20,DS415,,,,,Catalogue course from a teacher's website profile
+course-435,Entrepreneurship & Leadership,,quest.edu.pk https://quest.edu.pk/teacher/329/,2026-12-20,435,,,,,Catalogue course from a teacher's website profile
+course-DS223,Analysis of Algorithms,,quest.edu.pk https://quest.edu.pk/teacher/329/,2026-12-20,DS223,,,,,Catalogue course from a teacher's website profile
+course-ITC325,Virtual Systems & Services,,quest.edu.pk https://quest.edu.pk/teacher/329/,2026-12-20,ITC325,,,,,Catalogue course from a teacher's website profile
+course-AL425,Professional  Practices,,quest.edu.pk https://quest.edu.pk/teacher/330/,2026-12-20,AL425,,,,,Catalogue course from a teacher's website profile
+course-425,Operating Systems,,quest.edu.pk https://quest.edu.pk/teacher/330/,2026-12-20,425,,,,,Catalogue course from a teacher's website profile
+course-MTH-424,Professional  Practices,,quest.edu.pk https://quest.edu.pk/teacher/330/,2026-12-20,MTH-424,,,,,Catalogue course from a teacher's website profile
+course-436,Parallel & Distributed Computing,,quest.edu.pk https://quest.edu.pk/teacher/330/,2026-12-20,436,,,,,Catalogue course from a teacher's website profile
+course-439,Big Data Analytics,,quest.edu.pk https://quest.edu.pk/teacher/330/,2026-12-20,439,,,,,Catalogue course from a teacher's website profile
+course-28,Fluid Mechanics & Hydraulics-I,,quest.edu.pk https://quest.edu.pk/teacher/338/,2026-12-20,28,,,,,Catalogue course from a teacher's website profile
+course-33,Fluid Mechanics & Hydraulics-II,,quest.edu.pk https://quest.edu.pk/teacher/338/,2026-12-20,33,,,,,Catalogue course from a teacher's website profile
+course-DS221,Introduction to Data Science,,quest.edu.pk https://quest.edu.pk/teacher/340/,2026-12-20,DS221,,,,,Catalogue course from a teacher's website profile
+course-NA,Pre-Calculus-I*,,quest.edu.pk https://quest.edu.pk/teacher/341/,2026-12-20,NA,,,,,Catalogue course from a teacher's website profile
+course-MS124,Pre-Calculus-II*,,quest.edu.pk https://quest.edu.pk/teacher/341/,2026-12-20,MS124,,,,,Catalogue course from a teacher's website profile
+course-CY323,Ethical  Hacking  and Penetration Testing,,quest.edu.pk https://quest.edu.pk/teacher/344/,2026-12-20,CY323,,,,,Catalogue course from a teacher's website profile
+course-CYS112,Programming  Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/344/,2026-12-20,CYS112,,,,,Catalogue course from a teacher's website profile
+course-CYS421,Cloud  Security,,quest.edu.pk https://quest.edu.pk/teacher/344/,2026-12-20,CYS421,,,,,Catalogue course from a teacher's website profile
+course-CS101,Computer Fundamentals,,quest.edu.pk https://quest.edu.pk/teacher/346/,2026-12-20,CS101,,,,,Catalogue course from a teacher's website profile
+course-CYS412,Parallel  & Distributed  Computing,,quest.edu.pk https://quest.edu.pk/teacher/346/,2026-12-20,CYS412,,,,,Catalogue course from a teacher's website profile
+course-CYS422,Wireless  and Mobile Security,,quest.edu.pk https://quest.edu.pk/teacher/346/,2026-12-20,CYS422,,,,,Catalogue course from a teacher's website profile
+course-CYS213,Database  Systems,,quest.edu.pk https://quest.edu.pk/teacher/346/,2026-12-20,CYS213,,,,,Catalogue course from a teacher's website profile
+course-CYS222,Cyber  Laws  & Cyber  Crime,,quest.edu.pk https://quest.edu.pk/teacher/346/,2026-12-20,CYS222,,,,,Catalogue course from a teacher's website profile
+course-206,Functional English,,quest.edu.pk https://quest.edu.pk/teacher/348/,2026-12-20,206,,,,,Catalogue course from a teacher's website profile
+course-330,Functional English,,quest.edu.pk https://quest.edu.pk/teacher/348/,2026-12-20,330,,,,,Catalogue course from a teacher's website profile
+course-AL322,Computer Vision,,quest.edu.pk https://quest.edu.pk/teacher/58/,2026-12-20,AL322,,,,,Catalogue course from a teacher's website profile
+course-AL324,Autonomous Systems,,quest.edu.pk https://quest.edu.pk/teacher/58/,2026-12-20,AL324,,,,,Catalogue course from a teacher's website profile
+course-AL121,Object Oriented Programming,,quest.edu.pk https://quest.edu.pk/teacher/58/,2026-12-20,AL121,,,,,Catalogue course from a teacher's website profile
+course-192,Statistics & Probability,,quest.edu.pk https://quest.edu.pk/teacher/215/,2026-12-20,192,,,,,Catalogue course from a teacher's website profile
+course-444,Statistics,,quest.edu.pk https://quest.edu.pk/teacher/215/,2026-12-20,444,,,,,Catalogue course from a teacher's website profile
+course-DS226,Advance Statistics,,quest.edu.pk https://quest.edu.pk/teacher/215/,2026-12-20,DS226,,,,,Catalogue course from a teacher's website profile
+course-MTH-225,Probability and Statistics,,quest.edu.pk https://quest.edu.pk/teacher/215/,2026-12-20,MTH-225,,,,,Catalogue course from a teacher's website profile
+course-469,Probability Theory,,quest.edu.pk https://quest.edu.pk/teacher/215/,2026-12-20,469,,,,,Catalogue course from a teacher's website profile
+course-MTH105,Islamic studies,,quest.edu.pk https://quest.edu.pk/teacher/217/,2026-12-20,MTH105,,,,,Catalogue course from a teacher's website profile
+course-309,Electrical Power Generation,,quest.edu.pk https://quest.edu.pk/teacher/129/,2026-12-20,309,,,,,Catalogue course from a teacher's website profile

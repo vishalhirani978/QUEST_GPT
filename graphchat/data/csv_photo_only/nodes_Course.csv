@@ -1,0 +1,23 @@
+﻿id,name,aliases,source,verified_date,code,credit_hours,theory_credits,lab_credits,batch,notes
+course-23AI-IS,Information Security,IS,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-IS,3+0,3,0,23AI,
+course-23AI-DL,Deep Learning,DL,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-DL,3+1,3,1,23AI,
+course-23AI-PM,Project Management,PM,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-PM,2+0,2,0,23AI,
+course-23AI-TBW,Technical & Business Writing,T&BW,"AI Dept timetable 23AI, 14-09-2026",2026-12-19,23AI-TBW,3+0,3,0,23AI,Printed as T&BW
+course-24AI-OS,Operating Systems,OS,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-OS,2+1,2,1,24AI,
+course-24AI-ANNDL,Artificial Neural Networks & Deep Learning,ANN&DL,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-ANNDL,3+1,3,1,24AI,Printed as ANN&DL
+course-24AI-CN,Computer Networks,CN,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-CN,2+1,2,1,24AI,
+course-24AI-KRR,Knowledge Representation & Reasoning,KRR,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-KRR,3+0,3,0,24AI,
+course-24AI-IM,Introduction to Management,IM,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-IM,2+0,2,0,24AI,
+course-24AI-TA,Theory of Automata,TA,"AI Dept timetable 24AI, 14-09-2026",2026-12-19,24AI-TA,2+0,2,0,24AI,
+course-25AI-DS,Data Structures,DS,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-DS,3+1,3,1,25AI,
+course-25AI-SWE,Software Engineering,SWE,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-SWE,3+0,3,0,25AI,
+course-25AI-AI,Artificial Intelligence,AI,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-AI,3+1,3,1,25AI,
+course-25AI-DBS,Database Systems,DBS,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-DBS,3+1,3,1,25AI,
+course-25AI-SP,Statistics and Probability,S&P,"AI Dept timetable 25AI, 14-09-2026",2026-12-19,25AI-SP,3+0,3,0,25AI,Printed as S&P
+course-26AI-CF,Computer Fundamentals,CF,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-CF,2+1,2,1,26AI,
+course-26AI-PF,Programming Fundamentals,PF,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-PF,3+1,3,1,26AI,
+course-26AI-IS,Islamic Studies / Ethics,IS,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-IS,2+0,2,0,26AI,Not Information Security (that is 23AI-IS)
+course-26AI-DM,Discrete Mathematics,DM,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-DM,3+0,3,0,26AI,
+course-26AI-FE,Functional English,FE,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-FE,3+0,3,0,26AI,
+course-26AI-AP,Applied Physics,AP,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-AP,2+0,2,0,26AI,
+course-26AI-PC1,Pre-Calculus-I,PC-I|PC-1,"AI Dept timetable 26AI, 07-09-2026",2026-12-19,26AI-PC1,3+0,3,0,26AI,Only for pre-medical students; printed as PC-I / PC-1
