@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GraphChat | QUEST</title>
+<style>
+  :root { --bg:#f3f6f5; --card:#fff; --ink:#14282b; --soft:#56696c;
+          --main:#0f5c63; --on:#fff; --line:#cfdbda; --mark:#d9a21b; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1b1d; --card:#172729; --ink:#e4eeed; --soft:#9db2b4;
+            --main:#5cc0c4; --on:#0f1b1d; --line:#2b4144; color-scheme:dark; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; height:100vh; height:100dvh; display:flex; flex-direction:column;
+         background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI",system-ui,sans-serif; }
+  header, main, form { width:100%; max-width:760px; margin:0 auto; padding:14px 18px; }
+  header { border-bottom:3px solid var(--main); }
+  h1 { margin:0; font:700 1.5rem Georgia,serif; }
+  header p { margin:0; color:var(--soft); }
+  main { flex:1; overflow-y:auto; }
+  .q { width:fit-content; max-width:85%; margin:14px 0 14px auto; padding:8px 14px;
+       background:var(--main); color:var(--on); border-radius:14px 14px 2px 14px;
+       white-space:pre-wrap; overflow-wrap:anywhere; }
+  .a { background:var(--card); border:1px solid var(--line); border-radius:4px;
+       padding:12px 14px; overflow-wrap:anywhere; }
+  .a > div:first-child { white-space:pre-wrap; }
+  .a.error { border-color:var(--mark); border-left-width:5px; }
+  .sources { margin:10px 0 0; padding:8px 0 0 12px; border-top:1px solid var(--line);
+             border-left:3px solid var(--mark); color:var(--soft); font-size:.85rem; }
+  details { margin-top:8px; font-size:.85rem; color:var(--soft); }
+  pre { white-space:pre-wrap; }
+  form { display:flex; gap:8px; }
+  input, button { font:inherit; padding:10px 14px; border-radius:6px; border:1px solid var(--line); }
+  input { flex:1; min-width:0; background:var(--card); color:var(--ink); }
+  button { background:var(--main); color:var(--on); cursor:pointer; }
+  button:disabled { opacity:.5; cursor:wait; }
+  :focus-visible { outline:3px solid var(--mark); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GraphChat</h1>
+  <p>Answers about QUEST, taken only from the knowledge graph.</p>
+</header>
+<main id="log" aria-live="polite">
+  <div class="a"><div>Ask about teachers, courses or class times. For example: Who teaches KRR to 24AI?</div></div>
+</main>
+<form id="form">
+  <input id="box" maxlength="300" placeholder="Type your question" aria-label="Your question" autocomplete="off" autofocus>
+  <button id="send">Ask</button>
+</form>
+<script>
+const log = document.getElementById("log");
+const form = document.getElementById("form");
+const box = document.getElementById("box");
+const send = document.getElementById("send");
+// A new id for each tab, so conversations do not mix
+const session = Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+
+// textContent only: graph data and user text are never run as HTML
+function add(tag, cls, text, parent) {
+  const el = document.createElement(tag);
+  if (cls) el.className = cls;
+  if (text) el.textContent = text;
+  parent.appendChild(el);
+  return el;
+}
+
+function label(source) {
+  if (typeof source === "string") return source;
+  return Object.values(source).filter(Boolean)
+    .map(v => typeof v === "object" ? JSON.stringify(v) : v).join(", ");
+}
+
+function show(card, data) {
+  card.firstChild.textContent = data.answer;
+  if (data.sources && data.sources.length) {
+    const list = add("div", "sources", "", card);
+    add("strong", "", "Sources", list);
+    data.sources.forEach(s => add("div", "", label(s), list));
+  }
+  if (data.cypher) {
+    const d = add("details", "", "", card);
+    add("summary", "", "Show the graph query", d);
+    add("pre", "", data.cypher, d);
+  }
+}
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const question = box.value.trim();
+  if (!question || send.disabled) return;
+  add("div", "q", question, log);
+  const card = add("div", "a", "", log);
+  add("div", "", "Looking in the graph...", card);
+  box.value = "";
+  send.disabled = true;
+  log.scrollTop = log.scrollHeight;
+  try {
+    const res = await fetch("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, session })
+    });
+    if (!res.ok) throw new Error(res.status);
+    show(card, await res.json());
+  } catch (err) {
+    card.classList.add("error");
+    card.firstChild.textContent = "No reply from the GraphChat server. Check that it is running in PowerShell, then ask again.";
+    box.value = question;
+  }
+  send.disabled = false;
+  box.focus();
+  card.scrollIntoView({ block: "nearest" });
+});
+</script>
+</body>
+</html>
