@@ -1,4 +1,4 @@
-"""Web server: serves the chat page and the /chat endpoint."""
+"""Web server: serves the chat page, the /chat endpoint and the admin routes."""
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -7,7 +7,7 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
-from app import db, pipeline
+from app import admin_auth, admin_facts, admin_types, db, pipeline
 
 PAGE = Path(__file__).resolve().parents[2] / "frontend" / "index.html"
 
@@ -17,8 +17,10 @@ async def lifespan(app):
     yield
     db.close()
 
-
 app = FastAPI(title="GraphChat", lifespan=lifespan)
+app.include_router(admin_auth.router)
+app.include_router(admin_types.router)
+app.include_router(admin_facts.router)
 
 
 class Question(BaseModel):

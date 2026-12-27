@@ -74,7 +74,7 @@ function label(source) {
 }
 
 function show(card, data) {
-  card.firstChild.textContent = data.answer;
+  card.firstChild.textContent = data.answer.replace(/\*\*/g, "");
   if (data.sources && data.sources.length) {
     const list = add("div", "sources", "", card);
     add("strong", "", "Sources", list);

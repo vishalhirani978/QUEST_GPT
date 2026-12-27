@@ -1,111 +1,64 @@
 ﻿# GraphChat
 
-Knowledge Graph chatbot for QUEST (Quaid-e-Awam University of Engineering, Science & Technology, Nawabshah).
+A chatbot for QUEST Nawabshah that answers only from a Neo4j Knowledge Graph.
+The LLM writes the graph query and phrases the answer. The graph supplies the facts.
 
-GraphChat answers questions about teachers, courses, batches, rooms, and class timings using facts stored in a Neo4j knowledge graph. The LLM writes a read-only Cypher query and phrases the answer from the returned rows; it does not supply outside knowledge.
+## Features
+- Chat page with sources under each answer
+- Read-only chatbot with a query validator
+- Admin console: add, rename and retire types; add, edit and delete facts
+- Audit log of changes
+- New types can be queried without code changes
 
-See [DOCUMENTATION.md](DOCUMENTATION.md) for the full architecture, graph schema, data pipeline, and file map.
-
-## Architecture
-
-```
-public QUEST website + AI Dept photographs/notes
-        -> scraper/ + data/build_csv.py
-        -> data/raw/ + data/staging/ + data/csv_photo_only/
-        -> data/finalize_phase1.py  (exact-name merge, review files)
-        -> data/csv/*.csv           (13 node + 11 relationship files)
-        -> backend/app/importer.py  (preview by default; --apply writes)
-        -> Neo4j 5 Community
-
-frontend/index.html
-   POST /chat -> backend/app/main.py -> backend/app/pipeline.py
-                    |                     |         |
-                    |                     |         +-> validator.py, prompts.py, schema_service.py
-                    |                     +-> db.read_session() -> Neo4j
-                    +-> llm.py -> OpenAI-compatible chat completions API
-```
+## How it works
+Question -> read schema -> LLM writes Cypher -> validator -> Neo4j (read session)
+-> LLM answers from the returned rows -> answer and sources
 
 ## Requirements
+Windows, Python 3.12, Docker Desktop, and an OpenAI-compatible LLM API key
+(tested with Groq, openai/gpt-oss-120b).
 
-- Python 3 with `pip` and a virtual environment (`.venv/` is gitignored)
-- Docker with Docker Compose (for Neo4j 5 Community)
-- An OpenAI-compatible LLM endpoint (Groq, Gemini, Ollama, etc.)
-
-Install dependencies:
-
+## Setup
 ```powershell
-pip install -r requirements.txt
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install fastapi "uvicorn[standard]" neo4j python-dotenv requests beautifulsoup4 pytest
+docker compose up -d
+```
+Create a `.env` file with: NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD, LLM_BASE_URL,
+LLM_API_KEY, LLM_MODEL, ADMIN_USER, ADMIN_PASSWORD. Never share this file.
+
+Load the data (the first command is a preview):
+```powershell
+python backend\app\importer.py
+python backend\app\importer.py --apply
 ```
 
-## Configuration
+## Run
+```powershell
+python -m uvicorn app.main:app --app-dir backend --reload
+```
+- Chat: http://127.0.0.1:8000
+- Admin: http://127.0.0.1:8000/admin
 
-Copy `.env.example` to `.env` and set:
+## Test
+```powershell
+python -m pytest backend\tests -v
+python eval\run_eval.py
+```
+The security tests need the app running.
 
-| Key | Purpose |
-| --- | --- |
-| `NEO4J_URI` | Bolt URI, default `bolt://localhost:7687` |
-| `NEO4J_USER` | Neo4j user, default `neo4j` |
-| `NEO4J_PASSWORD` | Neo4j password (also used by `docker-compose.yml`) |
-| `LLM_BASE_URL` | Base URL of the OpenAI-compatible API (e.g. `https://api.groq.com/openai/v1`) |
-| `LLM_API_KEY` | API key for that endpoint |
-| `LLM_MODEL` | Model name to request |
+## Results
+- 27 of 27 automated tests passed
+- Benchmark: 31 of 32 by automatic check; 32 of 32 after reviewing the one failure
+- Median response time: 1.5 s
 
-`.env` is gitignored. Note that `.env.example` still lists `LLM_PROVIDER`; `llm.py` uses the three `LLM_*` keys above.
-
-## Quick start
-
-Run these from the `graphchat` folder unless noted.
-
-1. Start Neo4j:
-
-   ```powershell
-   docker compose up -d
-   ```
-
-   Browser UI: `http://localhost:7474`, Bolt: `bolt://localhost:7687`.
-
-2. Verify the database and read-only reader session:
-
-   ```powershell
-   python backend\check_setup.py
-   ```
-
-3. Preview the CSV import, then load the graph:
-
-   ```powershell
-   python backend\app\importer.py
-   python backend\app\importer.py --apply
-   ```
-
-   Import problems are written to `data/staging/import_errors.csv`. Re-running `--apply` is safe (MERGE-based; registry and audit entries are preserved).
-
-4. Run the API server from `backend/`:
-
-   ```powershell
-   cd backend
-   uvicorn app.main:app --reload
-   ```
-
-5. Open `http://localhost:8000/` and ask a question, for example: *"Who teaches KRR in 24AI?"*
-
-The UI sends `{question, session}` to `POST /chat` and displays the answer, its sources, and the generated Cypher query.
-
-## Other commands
-
-| Command (folder) | Purpose |
-| --- | --- |
-| `python sample_queries.py` (`backend/`) | 15 fixed read-query smoke tests against Neo4j |
-| `python chat.py` (`backend/`) | Interactive terminal chat; `--demo` runs 5 sample questions with a 20 s pause |
-| `python scraper\fetch_pages.py` | Fetch 23 public QUEST pages (robots.txt-aware, 3 s delay) into `data/raw/pages/` |
-| `python scraper\fetch_teachers.py` | Fetch teacher list and profile pages into `data/raw/teachers/` (resumable) |
-| `python scraper\parse_teachers.py` | Parse saved profiles into `data/staging/web_professors.csv`, `web_departments.csv`, `match_candidates.csv` |
-| `python data\build_csv.py` | Build the 12 photo-derived CSVs from transcribed timetables and staff lists |
-| `python data\finalize_phase1.py` | Merge photo and website data into the final `data/csv/` set plus review files |
-
-## Data and safety notes
-
-- `data/csv/` is the final import set: **947 nodes** across 13 labels and **1,217 relationships** across 11 types, each with `source` and `verified_date` provenance.
-- Read-only access is enforced by `READ_ACCESS` sessions for chat plus a Cypher validator that rejects write keywords, procedures, comments, multi-statements, unlabelled matches, and internal registry/audit labels. Only `importer.py` and `check_setup.py` use write sessions.
-- Staff email addresses are masked in chat responses except `info@quest.edu.pk` and `admissions@quest.edu.pk`; phone numbers are not collected from teacher profiles.
-- Questions are limited to 300 characters and 10 requests per 60 seconds per browser tab; conversation history is kept in memory and resets on restart.
-- `data/raw/` is gitignored; `eval/` is currently empty. Identity matches still needing human confirmation are listed in `data/staging/review_to_confirm.csv` and `data/staging/alias_collisions.csv`.
+## Limitations
+- Neo4j Community has no user roles, so read-only access relies on read sessions
+  and the validator
+- No CSV import screen; approval workflow and graph view not built
+- Properties have no data types or required/optional setting
+- Not tested: record editing, instructions hidden in a record, a library-domain
+  graph, first-try query validity, hallucination rate
+- Benchmark questions were written from data known to be in the graph
+- Permission to use the website data is still to be confirmed

@@ -1,0 +1,140 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>GraphChat Admin</title>
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 16px;
+  }
+
+  input,
+  button {
+    font-size: 15px;
+    padding: 7px;
+    margin: 3px 0;
+  }
+
+  li {
+    margin: 4px 0;
+  }
+</style>
+<h1>GraphChat Admin</h1>
+
+<div id="loginBox">
+  <input id="user" placeholder="Username">
+  <input id="pass" type="password" placeholder="Password">
+  <button id="loginBtn">Log in</button>
+</div>
+<p id="msg" style="color:#b00"></p>
+
+<div id="panel" hidden>
+  <p>Logged in as <b id="who"></b> <button id="logoutBtn">Log out</button></p>
+  <p><a href="/admin/facts">Manage facts</a></p>
+
+  <h2>Entity types</h2>
+  <ul id="entity"></ul>
+  <input id="eName" placeholder="Name, e.g. Scholarship">
+  <input id="eProps" placeholder="Properties, comma separated">
+  <input id="eAlias" placeholder="Other names, comma separated">
+  <button id="addEntity">Add entity type</button>
+
+  <h2>Relation types</h2>
+  <ul id="relation"></ul>
+  <input id="rName" placeholder="Name, e.g. AWARDS">
+  <input id="rFrom" placeholder="From types, e.g. University">
+  <input id="rTo" placeholder="To types, e.g. Scholarship">
+  <input id="rProps" placeholder="Properties, comma separated">
+  <button id="addRelation">Add relation type</button>
+</div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  const list = id => $(id).value.split(",").map(x => x.trim()).filter(Boolean);
+  let token = sessionStorage.getItem("token") || "";
+
+  async function api(path, method = "GET", body) {
+    const res = await fetch(path, {
+      method,
+      headers: { "Content-Type": "application/json", "Authorization": "Bearer " + token },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || "Server error. Check PowerShell.");
+    return data;
+  }
+
+  function show(user) {
+    $("loginBox").hidden = !!user;
+    $("panel").hidden = !user;
+    $("who").textContent = user || "";
+  }
+
+  async function run(action) {
+    $("msg").textContent = "";
+    try { await action(); await load(); }
+    catch (e) { $("msg").textContent = e.message; alert(e.message); }
+  }
+
+  function button(text, onclick) {
+    const b = document.createElement("button");
+    b.textContent = text;
+    b.onclick = onclick;
+    return b;
+  }
+
+  async function load() {
+    const data = await api("/admin/types");
+    for (const kind of ["entity", "relation"]) {
+      $(kind).replaceChildren(...data[kind].map(t => {
+        const li = document.createElement("li");
+        const link = kind === "relation" ? ` (${t.from_types.join("|")} → ${t.to_types.join("|")})` : "";
+        const url = `/admin/types/${kind}/${t.name}`;
+        li.append(`${t.name}${link}: ${t.count} records `,
+          button("Rename", () => {
+            const name = prompt("New name for " + t.name);
+            if (name) run(() => api(url + "/rename", "POST", { new_name: name.trim() }));
+          }), " ",
+          button("Retire", () => {
+            if (confirm("Retire " + t.name + "?")) run(() => api(url + "/retire", "POST"));
+          }));
+        return li;
+      }));
+    }
+  }
+
+  async function check() {
+    try { show((await api("/admin/me")).user); await load(); } catch { show(null); }
+  }
+
+  $("loginBtn").onclick = async () => {
+    $("msg").textContent = "";
+    try {
+      const data = await api("/admin/login", "POST",
+        { username: $("user").value, password: $("pass").value });
+      token = data.token;
+      sessionStorage.setItem("token", token);
+      $("pass").value = "";
+      check();
+    } catch (e) { $("msg").textContent = e.message; }
+  };
+
+  $("logoutBtn").onclick = async () => {
+    try { await api("/admin/logout", "POST"); } catch { }
+    token = "";
+    sessionStorage.removeItem("token");
+    show(null);
+  };
+
+  $("addEntity").onclick = () => run(() => api("/admin/types/entity", "POST",
+    { name: $("eName").value.trim(), properties: list("eProps"), aliases: list("eAlias") }));
+
+  $("addRelation").onclick = () => run(() => api("/admin/types/relation", "POST",
+    {
+      name: $("rName").value.trim(), from_types: list("rFrom"), to_types: list("rTo"),
+      properties: list("rProps")
+    }));
+
+  if (token) check();
+</script>

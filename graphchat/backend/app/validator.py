@@ -18,7 +18,7 @@ def validate(query):
         raise Unsafe("write or procedure keyword")
     if re.search(r"\b_(AuditLog|EntityType|RelationType)\b", q):
         raise Unsafe("internal data")
-    if re.search(r"MATCH\s*\(\s*\w*\s*\)(?!\s*[-<])", bare, re.I):
+    if re.search(r"(?:\bMATCH|,|=)\s*\(\s*\w*\s*(?:\)(?!\s*[-<])|\{|WHERE\b)", bare, re.I):
         raise Unsafe("unlabelled match")
     if not re.match(r"(MATCH|OPTIONAL MATCH)\b", bare, re.I) or not re.search(r"\bRETURN\b", bare, re.I):
         raise Unsafe("not a read query")

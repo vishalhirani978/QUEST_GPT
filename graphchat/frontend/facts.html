@@ -1,0 +1,141 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>GraphChat Facts</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 800px; margin: 30px auto; padding: 0 16px; }
+  input, select, button { font-size: 15px; padding: 7px; margin: 3px 0; }
+</style>
+<h1>Facts</h1>
+<p><a href="/admin">Back to types</a></p>
+<p id="msg" style="color:#b00"></p>
+
+<h2>Records</h2>
+<select id="type"></select>
+<input id="q" placeholder="Search by name"> <button id="find">Search</button>
+<ul id="results"></ul>
+
+<h3>Add or edit a record</h3>
+<input id="id" placeholder="id (blank = automatic)">
+<input id="name" placeholder="Name">
+<input id="aliases" placeholder="Other names, comma separated">
+<div id="props"></div>
+<input id="source" placeholder="Source">
+<input id="date" type="date">
+<button id="add">Add new</button> <button id="save">Save changes</button>
+
+<h2>Links</h2>
+<select id="rtype"></select>
+<input id="from" placeholder="From id">
+<input id="to" placeholder="To id">
+<input id="lsource" placeholder="Source">
+<input id="ldate" type="date">
+<button id="link">Save link</button>
+<ul id="links"></ul>
+
+<script>
+const $ = id => document.getElementById(id);
+const token = sessionStorage.getItem("token") || "";
+let types = {}, shown = "";
+
+async function api(path, method = "GET", body) {
+  const res = await fetch(path, {
+    method,
+    headers: { "Content-Type": "application/json", "Authorization": "Bearer " + token },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Error. Check PowerShell.");
+  return data;
+}
+
+async function run(action, done) {
+  $("msg").textContent = "";
+  try { await action(); if (done) alert(done); }
+  catch (e) { $("msg").textContent = e.message; alert(e.message); }
+}
+
+function item(text, actions) {
+  const li = document.createElement("li");
+  li.append(text + " ");
+  for (const [label, fn] of actions) {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.onclick = fn;
+    li.append(b, " ");
+  }
+  return li;
+}
+
+function drawProps(values = {}) {
+  const t = types.entity.find(x => x.name === $("type").value);
+  const skip = ["id", "name", "aliases", "source", "verified_date"];
+  $("props").replaceChildren(...(t.properties || []).filter(p => !skip.includes(p)).map(p => {
+    const i = document.createElement("input");
+    i.placeholder = i.dataset.key = p;
+    i.value = values[p] ?? "";
+    return i;
+  }));
+}
+
+function form() {
+  const props = {};
+  for (const i of $("props").children) props[i.dataset.key] = i.value;
+  return { type: $("type").value, id: $("id").value.trim(), name: $("name").value,
+    aliases: $("aliases").value.split(",").map(x => x.trim()).filter(Boolean),
+    source: $("source").value, verified_date: $("date").value, props };
+}
+
+function fill(n) {
+  $("id").value = n.id;
+  $("name").value = n.name;
+  $("aliases").value = (n.aliases || []).join(", ");
+  $("source").value = n.source || "";
+  $("date").value = n.verified_date || "";
+  drawProps(n);
+}
+
+async function search() {
+  const rows = await api(`/admin/api/nodes?type=${$("type").value}&q=${encodeURIComponent($("q").value)}`);
+  $("results").replaceChildren(...rows.map(n => item(`${n.name} [${n.id}]`, [
+    ["Edit", () => fill(n)],
+    ["Links", () => { shown = n.id; run(showLinks); }],
+    ["Delete", () => confirm("Delete " + n.name + "?") && run(async () => {
+      await api("/admin/api/node?id=" + encodeURIComponent(n.id), "DELETE");
+      await search();
+    })]
+  ])));
+}
+
+async function showLinks() {
+  const rows = await api("/admin/api/links?id=" + encodeURIComponent(shown));
+  $("links").replaceChildren(...rows.map(r => item(`${r.from_id} → ${r.type} → ${r.to_id}`, [
+    ["Delete", () => confirm("Delete this link?") && run(async () => {
+      await api("/admin/api/link?rid=" + encodeURIComponent(r.rid), "DELETE");
+      await showLinks();
+    })]
+  ])));
+}
+
+const saveNode = method => run(async () => {
+  await api("/admin/api/node", method, form());
+  await search();
+}, "Saved");
+
+$("find").onclick = () => run(search);
+$("add").onclick = () => saveNode("POST");
+$("save").onclick = () => saveNode("PUT");
+$("type").onchange = () => { drawProps(); $("results").replaceChildren(); };
+$("link").onclick = () => run(async () => {
+  await api("/admin/api/link", "POST", { type: $("rtype").value, from_id: $("from").value.trim(),
+    to_id: $("to").value.trim(), source: $("lsource").value, verified_date: $("ldate").value });
+  shown = $("from").value.trim();
+  await showLinks();
+}, "Link saved");
+
+run(async () => {
+  types = await api("/admin/types");
+  $("type").append(...types.entity.map(t => new Option(t.name)));
+  $("rtype").append(...types.relation.map(t => new Option(t.name)));
+  drawProps();
+});
+</script>
