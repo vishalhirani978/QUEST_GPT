@@ -1,0 +1,10 @@
+INFO:     127.0.0.1:54954 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54965 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54968 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54977 - "GET /admin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "POST /admin/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "GET /admin/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "GET /admin/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "GET /admin/facts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "GET /admin/types HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54985 - "POST /chat HTTP/1.1" 200 OK
